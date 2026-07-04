@@ -10,10 +10,6 @@
  *  - Application Data(HTTP Message)
  *
  * UDP, ICMP 등 TCP가 아닌 패킷은 무시한다.
- *
- * 컴파일: gcc sniff_improved.c -o sniff_improved -lpcap
- * 실행:   sudo ./sniff_improved            (인터페이스 이름 자동 탐색)
- *         sudo ./sniff_improved enp0s3     (인터페이스 이름 직접 지정)
  */
 
 #include <stdlib.h>
